@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "hello_test_mod",
+  "version": "${version}",
+  "name": "Hello Test Mod",
+  "description": "مود تجريبي بسيط للتجربة على GitHub Actions — يرحب باللاعب عند دخول العالم.",
+  "authors": [
+    "You"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.hellotest.HelloTestMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~26.2",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
